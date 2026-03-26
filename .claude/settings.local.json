@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.klgates.com)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)",
+      "Bash(printf 'RewriteEngine On\\\\nRewriteRule ^favicon\\\\\\\\.ico$ favicon.svg [L,T=image/svg+xml]\\\\nRewriteCond %%{REQUEST_URI} !^/public/\\\\nRewriteRule ^\\(.*\\)$ /public/$1 [L]\\\\n')",
+      "Bash(\"C:/Users/jhuis/Documents/NetBeansProjects/Qualls/.htaccess\")",
+      "Bash(\"C:/Users/jhuis/Documents/NetBeansProjects/Qualls/.htaccess\":*)",
+      "Skill(push)"
+    ]
+  }
+}
